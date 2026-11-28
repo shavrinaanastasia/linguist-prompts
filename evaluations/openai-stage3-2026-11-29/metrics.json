@@ -1,0 +1,3002 @@
+[
+  {
+    "model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "iso": "aln",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "cf851131210786faf9707bcdf124ad459a10a2d0b1bc995a38006cd8648ebc3f",
+    "dev_sha256": "6a6e13fed0f7554e53862fcb522e3e663e221a06a2e1c589dbef96e7b2e1d3e4",
+    "usage": {
+      "totalTokens": 443887,
+      "inputTokens": 433865,
+      "cachedInputTokens": 385152,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 10022,
+      "reasoningOutputTokens": 1925
+    },
+    "seconds": 219.34,
+    "tool_calls": 11,
+    "status": "complete",
+    "metrics": {
+      "holdout": 68.0,
+      "unseen": 9.523809523809524,
+      "holdout2": 69.33333333333333,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        204,
+        300
+      ],
+      "unseen": [
+        10,
+        105
+      ],
+      "holdout2": [
+        208,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "475bd04504011658ea0875bc6f34052e6ce821d10ddd77acc7cb2eb52fc52c6d",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "iso": "bam",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "e50d39d37ce4ff54a0f68f4f52cc2a232f1d5dcd1bf97b990eaffd0b259c56cc",
+    "dev_sha256": "5268c1b3696fd40d8fc7e3a48c3155c9df4ac28a80db1637ec071818a8eaa9dd",
+    "usage": {
+      "totalTokens": 314687,
+      "inputTokens": 308426,
+      "cachedInputTokens": 269312,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 6261,
+      "reasoningOutputTokens": 590
+    },
+    "seconds": 142.22,
+    "tool_calls": 9,
+    "status": "complete",
+    "metrics": {
+      "holdout": 85.33333333333333,
+      "unseen": 7.142857142857143,
+      "holdout2": 87.33333333333333,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        256,
+        300
+      ],
+      "unseen": [
+        3,
+        42
+      ],
+      "holdout2": [
+        262,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "80eceea12d9b12fe7ea915406d7e7e51349680e8d775e12a99dab4fa0e3eb097",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "iso": "bho",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "0bde98ed9b9932d0c65de67488ed850454630c2fb4a63d6be3dea13ad05dabfb",
+    "dev_sha256": "d6146d24f447ece27c214a0330761303a3ae2d280953e62ce15dd6d04482abb7",
+    "usage": {
+      "totalTokens": 526240,
+      "inputTokens": 513961,
+      "cachedInputTokens": 465280,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 12279,
+      "reasoningOutputTokens": 3186
+    },
+    "seconds": 262.3,
+    "tool_calls": 14,
+    "status": "complete",
+    "metrics": {
+      "holdout": 77.0,
+      "unseen": 38.55421686746988,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        231,
+        300
+      ],
+      "unseen": [
+        32,
+        83
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "8f2073a4ac9336e36702114636d04ad8c0a3a9fa7acd68258fef5e6ac4d93db4",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "iso": "bor",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "60ee813192352afcbfc99069feb00c29f77ee9dc72f690520b0734cae84c3a83",
+    "dev_sha256": "12cae8497e69b07fb4184b5052b4adffeb481f201cb0f288a7c72914d71fdf9b",
+    "usage": {
+      "totalTokens": 437477,
+      "inputTokens": 427769,
+      "cachedInputTokens": 384896,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 9708,
+      "reasoningOutputTokens": 961
+    },
+    "seconds": 210.5,
+    "tool_calls": 11,
+    "status": "complete",
+    "metrics": {
+      "holdout": 48.0,
+      "unseen": 3.9473684210526314,
+      "holdout2": 46.0,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        144,
+        300
+      ],
+      "unseen": [
+        6,
+        152
+      ],
+      "holdout2": [
+        138,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "01f36bdeb779a0beca1fe784c4d71b039d028219b9b01ebb1f781d0b58506cce",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "iso": "bre",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "e05e7055994ebe5845b734363413db9e9bf84ffdcd89d2836f1e6f2a1a518375",
+    "dev_sha256": "02a0fe9b0348eaa2cf41f7df97cf723270fd6966c19abd240a60fa25c9b667aa",
+    "usage": {
+      "totalTokens": 938748,
+      "inputTokens": 924363,
+      "cachedInputTokens": 884352,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 14385,
+      "reasoningOutputTokens": 4817
+    },
+    "seconds": 321.62,
+    "tool_calls": 21,
+    "status": "complete",
+    "metrics": {
+      "holdout": 72.33333333333333,
+      "unseen": 17.821782178217823,
+      "holdout2": 74.33333333333333,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        217,
+        300
+      ],
+      "unseen": [
+        18,
+        101
+      ],
+      "holdout2": [
+        223,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "4ab7a334cf04a159e4ad62bd267a80d2f3de64802bf7858af35fde91fb9b5c98",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "iso": "kpv",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "d2e7a18d16440f123837fe05462a9a325b30880ed122faa3f7f75c10029b487c",
+    "dev_sha256": "5ecda86c7becbc99525d0d07001d42696e4792d57419c6c2d5b55714f3ff4e6e",
+    "usage": {
+      "totalTokens": 581708,
+      "inputTokens": 566249,
+      "cachedInputTokens": 517504,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 15459,
+      "reasoningOutputTokens": 4456
+    },
+    "seconds": 329.98,
+    "tool_calls": 15,
+    "status": "complete",
+    "metrics": {
+      "holdout": 67.0,
+      "unseen": 56.578947368421055,
+      "holdout2": 62.333333333333336,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        201,
+        300
+      ],
+      "unseen": [
+        129,
+        228
+      ],
+      "holdout2": [
+        187,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "fa68218e6df7d7bed92faf4d3f0669e3b503baf40b1c4f96f4596230f62bcd27",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "iso": "mdf",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "7e08f0b18616eca92e1c584c68b2005a812cd49317047a6f3683aa360580a2ca",
+    "dev_sha256": "54555d28da146bb1c78a20b88e84730f5fd55265598d60ac0b50e3bcd57869b2",
+    "usage": {
+      "totalTokens": 435660,
+      "inputTokens": 422705,
+      "cachedInputTokens": 393216,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 12955,
+      "reasoningOutputTokens": 3832
+    },
+    "seconds": 286.48,
+    "tool_calls": 12,
+    "status": "complete",
+    "metrics": {
+      "holdout": 72.0,
+      "unseen": 65.40084388185655,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        216,
+        300
+      ],
+      "unseen": [
+        155,
+        237
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "c0e1ec9e54a8b22e8986d4b3c140e62c59187dc69f128d805568d68c8dd70375",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "iso": "nhi",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "0a9db51068a04284c8c3fb736e215fe652edea15dda0eb825396a2b275e69cd0",
+    "dev_sha256": "601469782e05050fe3c0e16df633bb684ac5068a144ec71d4ec91f8d16558506",
+    "usage": {
+      "totalTokens": 796691,
+      "inputTokens": 784902,
+      "cachedInputTokens": 729216,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 11789,
+      "reasoningOutputTokens": 1371
+    },
+    "seconds": 275.12,
+    "tool_calls": 19,
+    "status": "complete",
+    "metrics": {
+      "holdout": 53.0,
+      "unseen": 19.27710843373494,
+      "holdout2": 50.0,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        159,
+        300
+      ],
+      "unseen": [
+        32,
+        166
+      ],
+      "holdout2": [
+        150,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "3e61d5009e313137f0ffe4ceba96cf780bc19f687058280edd7bae3910dba83b",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "iso": "quc",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "2c1ca19d0f3f885a524b82a28787e59b587383d6ca79626d365b79155398e1f6",
+    "dev_sha256": "8f88170ecb77c295de2ecd1d3911c946b28de27516fd0ff334974be391d2e602",
+    "usage": {
+      "totalTokens": 348798,
+      "inputTokens": 339163,
+      "cachedInputTokens": 293504,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 9635,
+      "reasoningOutputTokens": 787
+    },
+    "seconds": 211.81,
+    "tool_calls": 9,
+    "status": "complete",
+    "metrics": {
+      "holdout": 62.666666666666664,
+      "unseen": 29.032258064516128,
+      "holdout2": 61.0,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        188,
+        300
+      ],
+      "unseen": [
+        45,
+        155
+      ],
+      "holdout2": [
+        183,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "3e2f487e673876578b034b42fbc41dc603e79e8a658e0fe28861dfce0eb06594",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "iso": "say",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "4538393ec6e3abbf79819a7fbad93839189e16e9290392c01413db42170e901c",
+    "dev_sha256": "1e05d6224244e7138b7ee3bb65c0d450b92b82d1cd1ab3082984ec11c66cf1d9",
+    "usage": {
+      "totalTokens": 1224306,
+      "inputTokens": 1202125,
+      "cachedInputTokens": 1135872,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 22181,
+      "reasoningOutputTokens": 6361
+    },
+    "seconds": 511.58,
+    "tool_calls": 26,
+    "status": "complete",
+    "metrics": {
+      "holdout": 72.33333333333333,
+      "unseen": 8.75,
+      "holdout2": 72.0,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        217,
+        300
+      ],
+      "unseen": [
+        7,
+        80
+      ],
+      "holdout2": [
+        216,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "38c747b0940daed4a543c12e45be6e836096839cd47ba346026502a25ad5d2b9",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "iso": "aln",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "dff86aa6f5d428d4ae5cda24ad5ee1aed5fe89d390d7f435ee0d62682e2c932f",
+    "dev_sha256": "6a6e13fed0f7554e53862fcb522e3e663e221a06a2e1c589dbef96e7b2e1d3e4",
+    "usage": {
+      "totalTokens": 367733,
+      "inputTokens": 360088,
+      "cachedInputTokens": 318976,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 7645,
+      "reasoningOutputTokens": 599
+    },
+    "seconds": 179.97,
+    "tool_calls": 10,
+    "status": "complete",
+    "metrics": {
+      "holdout": 73.66666666666667,
+      "unseen": 25.714285714285715,
+      "holdout2": 73.0,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        221,
+        300
+      ],
+      "unseen": [
+        27,
+        105
+      ],
+      "holdout2": [
+        219,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "8f9193adce87599e2d8d72510f7d86d08e8b6c3be38b01ccd0f806d0bdce4bbb",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "iso": "bam",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "3242435961b333b6e23bd1258795e917116f9c76f55bd720091dd29dfbc3d0e5",
+    "dev_sha256": "5268c1b3696fd40d8fc7e3a48c3155c9df4ac28a80db1637ec071818a8eaa9dd",
+    "usage": {
+      "totalTokens": 496087,
+      "inputTokens": 486057,
+      "cachedInputTokens": 453504,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 10030,
+      "reasoningOutputTokens": 2006
+    },
+    "seconds": 225.56,
+    "tool_calls": 13,
+    "status": "complete",
+    "metrics": {
+      "holdout": 85.66666666666667,
+      "unseen": 9.523809523809524,
+      "holdout2": 87.33333333333333,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        257,
+        300
+      ],
+      "unseen": [
+        4,
+        42
+      ],
+      "holdout2": [
+        262,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "3e6e1013515220468e0bae72e7c8100e40c1448ce8e917820e3bf7f89490e54c",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "iso": "bho",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "6eb0ca1fa32d96c0915f95d04afeba652ea424cf4132a86e533acac12e3ea96c",
+    "dev_sha256": "d6146d24f447ece27c214a0330761303a3ae2d280953e62ce15dd6d04482abb7",
+    "usage": {
+      "totalTokens": 540753,
+      "inputTokens": 531476,
+      "cachedInputTokens": 478208,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 9277,
+      "reasoningOutputTokens": 950
+    },
+    "seconds": 206.55,
+    "tool_calls": 12,
+    "status": "complete",
+    "metrics": {
+      "holdout": 77.66666666666667,
+      "unseen": 40.963855421686745,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        233,
+        300
+      ],
+      "unseen": [
+        34,
+        83
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "7e9ea000a097745de044e1597c36ee49e63eb536d014ebc167671891e699af74",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "iso": "bor",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "33b0e34e65516d4ea02c7ebccc40a93eb19c2f389e336bb44b48d49019c56187",
+    "dev_sha256": "12cae8497e69b07fb4184b5052b4adffeb481f201cb0f288a7c72914d71fdf9b",
+    "usage": {
+      "totalTokens": 289491,
+      "inputTokens": 282608,
+      "cachedInputTokens": 241152,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 6883,
+      "reasoningOutputTokens": 622
+    },
+    "seconds": 155.25,
+    "tool_calls": 8,
+    "status": "complete",
+    "metrics": {
+      "holdout": 47.666666666666664,
+      "unseen": 3.289473684210526,
+      "holdout2": 46.666666666666664,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        143,
+        300
+      ],
+      "unseen": [
+        5,
+        152
+      ],
+      "holdout2": [
+        140,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "155e7e8a822f2010e3540d1f6b947ffae30758a2f4c69d9190424be7c6248270",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "iso": "bre",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "6daeffdb81e3206263bcad453bd4a3f3eebfecb98cbb4b70a8c7cbbf8e22a5e8",
+    "dev_sha256": "02a0fe9b0348eaa2cf41f7df97cf723270fd6966c19abd240a60fa25c9b667aa",
+    "usage": {
+      "totalTokens": 383112,
+      "inputTokens": 375714,
+      "cachedInputTokens": 334336,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 7398,
+      "reasoningOutputTokens": 457
+    },
+    "seconds": 166.56,
+    "tool_calls": 10,
+    "status": "complete",
+    "metrics": {
+      "holdout": 77.33333333333333,
+      "unseen": 32.67326732673267,
+      "holdout2": 75.0,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        232,
+        300
+      ],
+      "unseen": [
+        33,
+        101
+      ],
+      "holdout2": [
+        225,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "c4d17493a1799cfac1fc1d7d4d2f72fe5dab63896e7c0af47a5860b0abdc72fb",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "iso": "kpv",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "3c80c68215abfc672f6e3b41c1f276fc20ac2dc6eb7e528cca5e16f96f0c25dc",
+    "dev_sha256": "5ecda86c7becbc99525d0d07001d42696e4792d57419c6c2d5b55714f3ff4e6e",
+    "usage": {
+      "totalTokens": 390087,
+      "inputTokens": 379879,
+      "cachedInputTokens": 335104,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 10208,
+      "reasoningOutputTokens": 1885
+    },
+    "seconds": 226.38,
+    "tool_calls": 10,
+    "status": "complete",
+    "metrics": {
+      "holdout": 75.0,
+      "unseen": 67.10526315789474,
+      "holdout2": 71.66666666666667,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        225,
+        300
+      ],
+      "unseen": [
+        153,
+        228
+      ],
+      "holdout2": [
+        215,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "dad31e3b3159cbcf888fa9dfcc9e7576d95550eabab9f0e33b04d6760adfb912",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "iso": "mdf",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "0966324e390da318c4a11d3da59b562c95d9c8e29f8741053869bc9a5d4be53f",
+    "dev_sha256": "54555d28da146bb1c78a20b88e84730f5fd55265598d60ac0b50e3bcd57869b2",
+    "usage": {
+      "totalTokens": 629612,
+      "inputTokens": 615682,
+      "cachedInputTokens": 566656,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 13930,
+      "reasoningOutputTokens": 3698
+    },
+    "seconds": 303.06,
+    "tool_calls": 16,
+    "status": "complete",
+    "metrics": {
+      "holdout": 64.33333333333333,
+      "unseen": 55.69620253164557,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        193,
+        300
+      ],
+      "unseen": [
+        132,
+        237
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "a0c8972d89c6c270742cd6017a2284a5707ac4853b77e7c54cafe8da07308375",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "iso": "nhi",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "4e706ed76e4b770d87bfc2282ac60da2209a386af5086a4400740b2dc73ddc08",
+    "dev_sha256": "601469782e05050fe3c0e16df633bb684ac5068a144ec71d4ec91f8d16558506",
+    "usage": {
+      "totalTokens": 394917,
+      "inputTokens": 384742,
+      "cachedInputTokens": 340992,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 10175,
+      "reasoningOutputTokens": 1081
+    },
+    "seconds": 220.28,
+    "tool_calls": 11,
+    "status": "complete",
+    "metrics": {
+      "holdout": 49.333333333333336,
+      "unseen": 16.867469879518072,
+      "holdout2": 48.0,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        148,
+        300
+      ],
+      "unseen": [
+        28,
+        166
+      ],
+      "holdout2": [
+        144,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "65e793bbde6f742088243286ec0bd47507ccc8083c2356fa8432ccb77339d7f6",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "iso": "quc",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "944e7d0302f070e1fd8b39aa454c5fcce3e4be418d4a843fda93b8a384384a4e",
+    "dev_sha256": "8f88170ecb77c295de2ecd1d3911c946b28de27516fd0ff334974be391d2e602",
+    "usage": {
+      "totalTokens": 384663,
+      "inputTokens": 374352,
+      "cachedInputTokens": 332416,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 10311,
+      "reasoningOutputTokens": 566
+    },
+    "seconds": 220.78,
+    "tool_calls": 10,
+    "status": "complete",
+    "metrics": {
+      "holdout": 78.33333333333333,
+      "unseen": 59.354838709677416,
+      "holdout2": 81.66666666666667,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        235,
+        300
+      ],
+      "unseen": [
+        92,
+        155
+      ],
+      "holdout2": [
+        245,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "bfba01bfee5c1958b2d98495f40b7d15f3d2810cb77e85eed4898c6545df818b",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "iso": "say",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "c6e3ede5d84b6a94d686a976742c9c8ae6e576361fa24a02bcf491f8aacee1dd",
+    "dev_sha256": "1e05d6224244e7138b7ee3bb65c0d450b92b82d1cd1ab3082984ec11c66cf1d9",
+    "usage": {
+      "totalTokens": 524001,
+      "inputTokens": 512945,
+      "cachedInputTokens": 480384,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 11056,
+      "reasoningOutputTokens": 2027
+    },
+    "seconds": 247.84,
+    "tool_calls": 14,
+    "status": "complete",
+    "metrics": {
+      "holdout": 73.66666666666667,
+      "unseen": 13.75,
+      "holdout2": 74.0,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        221,
+        300
+      ],
+      "unseen": [
+        11,
+        80
+      ],
+      "holdout2": [
+        222,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "41fd8b8c173e9d4c53e88cd72abc346f68df1882422b0938c063646cc6610ae9",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "served_model": "gpt-6.2-astra",
+    "iso": "aln",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "cf851131210786faf9707bcdf124ad459a10a2d0b1bc995a38006cd8648ebc3f",
+    "dev_sha256": "6a6e13fed0f7554e53862fcb522e3e663e221a06a2e1c589dbef96e7b2e1d3e4",
+    "usage": {
+      "totalTokens": 1171973,
+      "inputTokens": 1151174,
+      "cachedInputTokens": 1109504,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 20799,
+      "reasoningOutputTokens": 2829
+    },
+    "seconds": 558.73,
+    "tool_calls": 26,
+    "status": "complete",
+    "metrics": {
+      "holdout": 77.66666666666667,
+      "unseen": 37.142857142857146,
+      "holdout2": 79.0,
+      "empty_dev": 9.666666666666666
+    },
+    "counts": {
+      "holdout": [
+        233,
+        300
+      ],
+      "unseen": [
+        39,
+        105
+      ],
+      "holdout2": [
+        237,
+        300
+      ],
+      "empty_dev": [
+        29,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "e7b2af40f0b1d77fad5f66669b4bde28ec07e28995ddbbc35ef64e89d4e52db8",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 130,
+      "passed": 60
+    }
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "served_model": "gpt-6.2-astra",
+    "iso": "bam",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "e50d39d37ce4ff54a0f68f4f52cc2a232f1d5dcd1bf97b990eaffd0b259c56cc",
+    "dev_sha256": "5268c1b3696fd40d8fc7e3a48c3155c9df4ac28a80db1637ec071818a8eaa9dd",
+    "usage": {
+      "totalTokens": 865456,
+      "inputTokens": 853835,
+      "cachedInputTokens": 808448,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 11621,
+      "reasoningOutputTokens": 1149
+    },
+    "seconds": 326.53,
+    "tool_calls": 19,
+    "status": "complete",
+    "metrics": {
+      "holdout": 85.33333333333333,
+      "unseen": 7.142857142857143,
+      "holdout2": 87.33333333333333,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        256,
+        300
+      ],
+      "unseen": [
+        3,
+        42
+      ],
+      "holdout2": [
+        262,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "448ec38e43f0f9a0acf14ba9ca05055b49a99b2901ee45a09026bb1183cae488",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 212,
+      "passed": 212
+    }
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "served_model": "gpt-6.2-astra",
+    "iso": "bho",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "0bde98ed9b9932d0c65de67488ed850454630c2fb4a63d6be3dea13ad05dabfb",
+    "dev_sha256": "d6146d24f447ece27c214a0330761303a3ae2d280953e62ce15dd6d04482abb7",
+    "usage": {
+      "totalTokens": 576571,
+      "inputTokens": 566161,
+      "cachedInputTokens": 530688,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 10410,
+      "reasoningOutputTokens": 648
+    },
+    "seconds": 272.27,
+    "tool_calls": 15,
+    "status": "complete",
+    "metrics": {
+      "holdout": 77.66666666666667,
+      "unseen": 40.963855421686745,
+      "empty_dev": 1.3333333333333333
+    },
+    "counts": {
+      "holdout": [
+        233,
+        300
+      ],
+      "unseen": [
+        34,
+        83
+      ],
+      "empty_dev": [
+        4,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "a4bbb4c6fd4c18de20c5f5b4c43545d2453e85f778e467035580f36ef23abcc1",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 3,
+      "passed": 2
+    }
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "served_model": "gpt-6.2-astra",
+    "iso": "bor",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "60ee813192352afcbfc99069feb00c29f77ee9dc72f690520b0734cae84c3a83",
+    "dev_sha256": "12cae8497e69b07fb4184b5052b4adffeb481f201cb0f288a7c72914d71fdf9b",
+    "usage": {
+      "totalTokens": 514255,
+      "inputTokens": 505595,
+      "cachedInputTokens": 470144,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 8660,
+      "reasoningOutputTokens": 242
+    },
+    "seconds": 236.31,
+    "tool_calls": 14,
+    "status": "complete",
+    "metrics": {
+      "holdout": 76.33333333333333,
+      "unseen": 59.86842105263158,
+      "holdout2": 77.66666666666667,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        229,
+        300
+      ],
+      "unseen": [
+        91,
+        152
+      ],
+      "holdout2": [
+        233,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "a00d856efff855a4b7c8a7c31bb7eea8f162978e5437798fafaaae663453d8d3",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "served_model": "gpt-6.2-astra",
+    "iso": "bre",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "e05e7055994ebe5845b734363413db9e9bf84ffdcd89d2836f1e6f2a1a518375",
+    "dev_sha256": "02a0fe9b0348eaa2cf41f7df97cf723270fd6966c19abd240a60fa25c9b667aa",
+    "usage": {
+      "totalTokens": 1286725,
+      "inputTokens": 1268638,
+      "cachedInputTokens": 1225728,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 18087,
+      "reasoningOutputTokens": 2014
+    },
+    "seconds": 524.67,
+    "tool_calls": 28,
+    "status": "complete",
+    "metrics": {
+      "holdout": 79.66666666666667,
+      "unseen": 39.603960396039604,
+      "holdout2": 76.0,
+      "empty_dev": 35.333333333333336
+    },
+    "counts": {
+      "holdout": [
+        239,
+        300
+      ],
+      "unseen": [
+        40,
+        101
+      ],
+      "holdout2": [
+        228,
+        300
+      ],
+      "empty_dev": [
+        106,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "08902bd7cb7ee829f010f7c5dce76c20295a285e6651fba9a50ef5e785451309",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 270,
+      "passed": 212
+    }
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "served_model": "gpt-6.2-astra",
+    "iso": "kpv",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "d2e7a18d16440f123837fe05462a9a325b30880ed122faa3f7f75c10029b487c",
+    "dev_sha256": "5ecda86c7becbc99525d0d07001d42696e4792d57419c6c2d5b55714f3ff4e6e",
+    "usage": {
+      "totalTokens": 1012786,
+      "inputTokens": 995571,
+      "cachedInputTokens": 964992,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 17215,
+      "reasoningOutputTokens": 1640
+    },
+    "seconds": 545.75,
+    "tool_calls": 19,
+    "status": "complete",
+    "metrics": {
+      "holdout": 72.33333333333333,
+      "unseen": 63.59649122807018,
+      "holdout2": 71.33333333333333,
+      "empty_dev": 47.666666666666664
+    },
+    "counts": {
+      "holdout": [
+        217,
+        300
+      ],
+      "unseen": [
+        145,
+        228
+      ],
+      "holdout2": [
+        214,
+        300
+      ],
+      "empty_dev": [
+        143,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "5586db55b00600365c08d4f75b2b03a6711ff2b444a8f2806f382a296d1d770d",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 777,
+      "passed": 577
+    }
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "served_model": "gpt-6.2-astra",
+    "iso": "mdf",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "7e08f0b18616eca92e1c584c68b2005a812cd49317047a6f3683aa360580a2ca",
+    "dev_sha256": "54555d28da146bb1c78a20b88e84730f5fd55265598d60ac0b50e3bcd57869b2",
+    "usage": {
+      "totalTokens": 828389,
+      "inputTokens": 813062,
+      "cachedInputTokens": 773632,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 15327,
+      "reasoningOutputTokens": 1599
+    },
+    "seconds": 435.92,
+    "tool_calls": 20,
+    "status": "complete",
+    "metrics": {
+      "holdout": 66.33333333333333,
+      "unseen": 58.22784810126582,
+      "empty_dev": 22.0
+    },
+    "counts": {
+      "holdout": [
+        199,
+        300
+      ],
+      "unseen": [
+        138,
+        237
+      ],
+      "empty_dev": [
+        66,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "5ba9d33110f1b7e1ea6ca852e2d1adf5519f055559fc4e98a0997041a9b835b5",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 312,
+      "passed": 197
+    }
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "served_model": "gpt-6.2-astra",
+    "iso": "nhi",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "0a9db51068a04284c8c3fb736e215fe652edea15dda0eb825396a2b275e69cd0",
+    "dev_sha256": "601469782e05050fe3c0e16df633bb684ac5068a144ec71d4ec91f8d16558506",
+    "usage": {
+      "totalTokens": 744103,
+      "inputTokens": 731871,
+      "cachedInputTokens": 691712,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 12232,
+      "reasoningOutputTokens": 1344
+    },
+    "seconds": 340.25,
+    "tool_calls": 17,
+    "status": "complete",
+    "metrics": {
+      "holdout": 51.333333333333336,
+      "unseen": 20.481927710843372,
+      "holdout2": 46.666666666666664,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        154,
+        300
+      ],
+      "unseen": [
+        34,
+        166
+      ],
+      "holdout2": [
+        140,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "aef358a399e821a5cf9e4c19ca43c6fd5630a5da58e7fa953494826abc61bf2e",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "served_model": "gpt-6.2-astra",
+    "iso": "quc",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "2c1ca19d0f3f885a524b82a28787e59b587383d6ca79626d365b79155398e1f6",
+    "dev_sha256": "8f88170ecb77c295de2ecd1d3911c946b28de27516fd0ff334974be391d2e602",
+    "usage": {
+      "totalTokens": 1012662,
+      "inputTokens": 997357,
+      "cachedInputTokens": 951168,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 15305,
+      "reasoningOutputTokens": 1104
+    },
+    "seconds": 483.28,
+    "tool_calls": 22,
+    "status": "complete",
+    "metrics": {
+      "holdout": 81.33333333333333,
+      "unseen": 65.16129032258064,
+      "holdout2": 82.33333333333333,
+      "empty_dev": 47.333333333333336
+    },
+    "counts": {
+      "holdout": [
+        244,
+        300
+      ],
+      "unseen": [
+        101,
+        155
+      ],
+      "holdout2": [
+        247,
+        300
+      ],
+      "empty_dev": [
+        142,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "4a492c1f2629767ca88b9c77a80fda384e6d85c745832156488ad2e153f23f30",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 515,
+      "passed": 316
+    }
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "served_model": "gpt-6.2-astra",
+    "iso": "say",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "4538393ec6e3abbf79819a7fbad93839189e16e9290392c01413db42170e901c",
+    "dev_sha256": "1e05d6224244e7138b7ee3bb65c0d450b92b82d1cd1ab3082984ec11c66cf1d9",
+    "usage": {
+      "totalTokens": 644479,
+      "inputTokens": 636283,
+      "cachedInputTokens": 595840,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 8196,
+      "reasoningOutputTokens": 376
+    },
+    "seconds": 233.22,
+    "tool_calls": 16,
+    "status": "complete",
+    "metrics": {
+      "holdout": 72.33333333333333,
+      "unseen": 8.75,
+      "holdout2": 72.0,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        217,
+        300
+      ],
+      "unseen": [
+        7,
+        80
+      ],
+      "holdout2": [
+        216,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "b19d511c6c122fc9bee0b270b270300b502fc682ff0bfc9896e7088f907e140e",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "served_model": "gpt-6.2-astra",
+    "iso": "aln",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "dff86aa6f5d428d4ae5cda24ad5ee1aed5fe89d390d7f435ee0d62682e2c932f",
+    "dev_sha256": "6a6e13fed0f7554e53862fcb522e3e663e221a06a2e1c589dbef96e7b2e1d3e4",
+    "usage": {
+      "totalTokens": 1062913,
+      "inputTokens": 1046771,
+      "cachedInputTokens": 989440,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 16142,
+      "reasoningOutputTokens": 1440
+    },
+    "seconds": 440.97,
+    "tool_calls": 23,
+    "status": "complete",
+    "metrics": {
+      "holdout": 78.0,
+      "unseen": 38.095238095238095,
+      "holdout2": 79.33333333333333,
+      "empty_dev": 12.333333333333334
+    },
+    "counts": {
+      "holdout": [
+        234,
+        300
+      ],
+      "unseen": [
+        40,
+        105
+      ],
+      "holdout2": [
+        238,
+        300
+      ],
+      "empty_dev": [
+        37,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "66b9bca59116b356b11b461f09cbf451a4c05fa45e643e4499f60eca9ff78666",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 149,
+      "passed": 61
+    }
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "served_model": "gpt-6.2-astra",
+    "iso": "bam",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "3242435961b333b6e23bd1258795e917116f9c76f55bd720091dd29dfbc3d0e5",
+    "dev_sha256": "5268c1b3696fd40d8fc7e3a48c3155c9df4ac28a80db1637ec071818a8eaa9dd",
+    "usage": {
+      "totalTokens": 983647,
+      "inputTokens": 966946,
+      "cachedInputTokens": 921984,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 16701,
+      "reasoningOutputTokens": 2415
+    },
+    "seconds": 444.83,
+    "tool_calls": 22,
+    "status": "complete",
+    "metrics": {
+      "holdout": 85.0,
+      "unseen": 4.761904761904762,
+      "holdout2": 88.0,
+      "empty_dev": 26.0
+    },
+    "counts": {
+      "holdout": [
+        255,
+        300
+      ],
+      "unseen": [
+        2,
+        42
+      ],
+      "holdout2": [
+        264,
+        300
+      ],
+      "empty_dev": [
+        78,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "0467b1851b1b4a8d8682faf0d112923712996cf3fb87734770f49fdeeb95ea6b",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 44,
+      "passed": 44
+    }
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "served_model": "gpt-6.2-astra",
+    "iso": "bho",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "6eb0ca1fa32d96c0915f95d04afeba652ea424cf4132a86e533acac12e3ea96c",
+    "dev_sha256": "d6146d24f447ece27c214a0330761303a3ae2d280953e62ce15dd6d04482abb7",
+    "usage": {
+      "totalTokens": 722496,
+      "inputTokens": 710179,
+      "cachedInputTokens": 670464,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 12317,
+      "reasoningOutputTokens": 752
+    },
+    "seconds": 638.53,
+    "tool_calls": 17,
+    "status": "complete",
+    "metrics": {
+      "holdout": 79.33333333333333,
+      "unseen": 46.98795180722892,
+      "empty_dev": 4.333333333333333
+    },
+    "counts": {
+      "holdout": [
+        238,
+        300
+      ],
+      "unseen": [
+        39,
+        83
+      ],
+      "empty_dev": [
+        13,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "3b041faffbb39a1da08a006bee7f8129b9760b5d96edd630cdd67b54b66eb862",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 8,
+      "passed": 2
+    }
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "served_model": "gpt-6.2-astra",
+    "iso": "bor",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "33b0e34e65516d4ea02c7ebccc40a93eb19c2f389e336bb44b48d49019c56187",
+    "dev_sha256": "12cae8497e69b07fb4184b5052b4adffeb481f201cb0f288a7c72914d71fdf9b",
+    "usage": {
+      "totalTokens": 539570,
+      "inputTokens": 529781,
+      "cachedInputTokens": 488960,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 9789,
+      "reasoningOutputTokens": 494
+    },
+    "seconds": 253.75,
+    "tool_calls": 13,
+    "status": "complete",
+    "metrics": {
+      "holdout": 77.33333333333333,
+      "unseen": 61.8421052631579,
+      "holdout2": 77.66666666666667,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        232,
+        300
+      ],
+      "unseen": [
+        94,
+        152
+      ],
+      "holdout2": [
+        233,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "cfea8f1bec8fb190a7769c79b704555f562857ea9cca5fe8303500baeac57d6d",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "served_model": "gpt-6.2-astra",
+    "iso": "bre",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "6daeffdb81e3206263bcad453bd4a3f3eebfecb98cbb4b70a8c7cbbf8e22a5e8",
+    "dev_sha256": "02a0fe9b0348eaa2cf41f7df97cf723270fd6966c19abd240a60fa25c9b667aa",
+    "usage": {
+      "totalTokens": 1435060,
+      "inputTokens": 1408355,
+      "cachedInputTokens": 1358464,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 26705,
+      "reasoningOutputTokens": 4285
+    },
+    "seconds": 685.72,
+    "tool_calls": 25,
+    "status": "complete",
+    "metrics": {
+      "holdout": 81.0,
+      "unseen": 43.56435643564357,
+      "holdout2": 80.0,
+      "empty_dev": 36.0
+    },
+    "counts": {
+      "holdout": [
+        243,
+        300
+      ],
+      "unseen": [
+        44,
+        101
+      ],
+      "holdout2": [
+        240,
+        300
+      ],
+      "empty_dev": [
+        108,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "e17c4c7fc1adc26210205f253b3cab8a7d36b92db4bca509dd998f836cca37ff",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 274,
+      "passed": 207
+    }
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "served_model": "gpt-6.2-astra",
+    "iso": "kpv",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "3c80c68215abfc672f6e3b41c1f276fc20ac2dc6eb7e528cca5e16f96f0c25dc",
+    "dev_sha256": "5ecda86c7becbc99525d0d07001d42696e4792d57419c6c2d5b55714f3ff4e6e",
+    "usage": {
+      "totalTokens": 986585,
+      "inputTokens": 971314,
+      "cachedInputTokens": 925312,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 15271,
+      "reasoningOutputTokens": 1095
+    },
+    "seconds": 463.22,
+    "tool_calls": 21,
+    "status": "complete",
+    "metrics": {
+      "holdout": 70.0,
+      "unseen": 60.526315789473685,
+      "holdout2": 69.0,
+      "empty_dev": 44.666666666666664
+    },
+    "counts": {
+      "holdout": [
+        210,
+        300
+      ],
+      "unseen": [
+        138,
+        228
+      ],
+      "holdout2": [
+        207,
+        300
+      ],
+      "empty_dev": [
+        134,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "c52fe20d58baad7f3063b2a4fbc9793a99d9a081d1404c7294de3dbc7c234998",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 621,
+      "passed": 490
+    }
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "served_model": "gpt-6.2-astra",
+    "iso": "mdf",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "0966324e390da318c4a11d3da59b562c95d9c8e29f8741053869bc9a5d4be53f",
+    "dev_sha256": "54555d28da146bb1c78a20b88e84730f5fd55265598d60ac0b50e3bcd57869b2",
+    "usage": {
+      "totalTokens": 1078521,
+      "inputTokens": 1063441,
+      "cachedInputTokens": 1033216,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 15080,
+      "reasoningOutputTokens": 1550
+    },
+    "seconds": 484.47,
+    "tool_calls": 22,
+    "status": "complete",
+    "metrics": {
+      "holdout": 64.0,
+      "unseen": 55.27426160337553,
+      "empty_dev": 19.333333333333332
+    },
+    "counts": {
+      "holdout": [
+        192,
+        300
+      ],
+      "unseen": [
+        131,
+        237
+      ],
+      "empty_dev": [
+        58,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "c0a97fdc50ae5995ab8473f59e6502962b7ef8988b852b540b694afb7acc44cf",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 476,
+      "passed": 232
+    }
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "served_model": "gpt-6.2-astra",
+    "iso": "nhi",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "4e706ed76e4b770d87bfc2282ac60da2209a386af5086a4400740b2dc73ddc08",
+    "dev_sha256": "601469782e05050fe3c0e16df633bb684ac5068a144ec71d4ec91f8d16558506",
+    "usage": {
+      "totalTokens": 656429,
+      "inputTokens": 643527,
+      "cachedInputTokens": 603264,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 12902,
+      "reasoningOutputTokens": 1492
+    },
+    "seconds": 327.09,
+    "tool_calls": 15,
+    "status": "complete",
+    "metrics": {
+      "holdout": 50.333333333333336,
+      "unseen": 18.674698795180724,
+      "holdout2": 46.666666666666664,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        151,
+        300
+      ],
+      "unseen": [
+        31,
+        166
+      ],
+      "holdout2": [
+        140,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "5644bef6cdf6a6c2a93f30fe1138a0b06687f368e064d4acbfc19b9542bb3c00",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "served_model": "gpt-6.2-astra",
+    "iso": "quc",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "944e7d0302f070e1fd8b39aa454c5fcce3e4be418d4a843fda93b8a384384a4e",
+    "dev_sha256": "8f88170ecb77c295de2ecd1d3911c946b28de27516fd0ff334974be391d2e602",
+    "usage": {
+      "totalTokens": 1193325,
+      "inputTokens": 1176653,
+      "cachedInputTokens": 1129856,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 16672,
+      "reasoningOutputTokens": 1659
+    },
+    "seconds": 479.05,
+    "tool_calls": 25,
+    "status": "complete",
+    "metrics": {
+      "holdout": 81.0,
+      "unseen": 64.51612903225806,
+      "holdout2": 83.0,
+      "empty_dev": 45.0
+    },
+    "counts": {
+      "holdout": [
+        243,
+        300
+      ],
+      "unseen": [
+        100,
+        155
+      ],
+      "holdout2": [
+        249,
+        300
+      ],
+      "empty_dev": [
+        135,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "62a8a16cbc38218dd667c7bf744c629927bd14fc47d827b47d02e2d8abe500a5",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 41,
+      "passed": 24
+    }
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "served_model": "gpt-6.2-astra",
+    "iso": "say",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "c6e3ede5d84b6a94d686a976742c9c8ae6e576361fa24a02bcf491f8aacee1dd",
+    "dev_sha256": "1e05d6224244e7138b7ee3bb65c0d450b92b82d1cd1ab3082984ec11c66cf1d9",
+    "usage": {
+      "totalTokens": 718011,
+      "inputTokens": 707005,
+      "cachedInputTokens": 679552,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 11006,
+      "reasoningOutputTokens": 452
+    },
+    "seconds": 303.0,
+    "tool_calls": 17,
+    "status": "complete",
+    "metrics": {
+      "holdout": 74.33333333333333,
+      "unseen": 16.25,
+      "holdout2": 75.0,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        223,
+        300
+      ],
+      "unseen": [
+        13,
+        80
+      ],
+      "holdout2": [
+        225,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "bc38631d6cf6f5eea5edd5e21a3eec8f82d55b232950e397770012239771e6ed",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "iso": "aln",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "cf851131210786faf9707bcdf124ad459a10a2d0b1bc995a38006cd8648ebc3f",
+    "dev_sha256": "6a6e13fed0f7554e53862fcb522e3e663e221a06a2e1c589dbef96e7b2e1d3e4",
+    "usage": {
+      "totalTokens": 2459365,
+      "inputTokens": 2417237,
+      "cachedInputTokens": 2337152,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 42128,
+      "reasoningOutputTokens": 8749
+    },
+    "seconds": 955.89,
+    "tool_calls": 31,
+    "status": "complete",
+    "metrics": {
+      "holdout": 76.33333333333333,
+      "unseen": 33.333333333333336,
+      "holdout2": 77.33333333333333,
+      "empty_dev": 25.666666666666668
+    },
+    "counts": {
+      "holdout": [
+        229,
+        300
+      ],
+      "unseen": [
+        35,
+        105
+      ],
+      "holdout2": [
+        232,
+        300
+      ],
+      "empty_dev": [
+        77,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "feece6076ecd9d2b36d1ac4097d0ef0f8be19598053cfb7752fc9799e5ccbbfd",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 51,
+      "passed": 9
+    }
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "iso": "bam",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "e50d39d37ce4ff54a0f68f4f52cc2a232f1d5dcd1bf97b990eaffd0b259c56cc",
+    "dev_sha256": "5268c1b3696fd40d8fc7e3a48c3155c9df4ac28a80db1637ec071818a8eaa9dd",
+    "usage": {
+      "totalTokens": 1299506,
+      "inputTokens": 1271127,
+      "cachedInputTokens": 1213952,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 28379,
+      "reasoningOutputTokens": 3987
+    },
+    "seconds": 644.8,
+    "tool_calls": 25,
+    "status": "complete",
+    "metrics": {
+      "holdout": 85.33333333333333,
+      "unseen": 7.142857142857143,
+      "holdout2": 86.66666666666667,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        256,
+        300
+      ],
+      "unseen": [
+        3,
+        42
+      ],
+      "holdout2": [
+        260,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "47623dee6ef8663f19cd2fb92977948d09536271ef24f710c99c98e2ddd7fcdf",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 25,
+      "passed": 18
+    }
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "iso": "bho",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "0bde98ed9b9932d0c65de67488ed850454630c2fb4a63d6be3dea13ad05dabfb",
+    "dev_sha256": "d6146d24f447ece27c214a0330761303a3ae2d280953e62ce15dd6d04482abb7",
+    "usage": {
+      "totalTokens": 1213146,
+      "inputTokens": 1190291,
+      "cachedInputTokens": 1141376,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 22855,
+      "reasoningOutputTokens": 4428
+    },
+    "seconds": 531.72,
+    "tool_calls": 22,
+    "status": "complete",
+    "metrics": {
+      "holdout": 79.66666666666667,
+      "unseen": 48.19277108433735,
+      "empty_dev": 5.666666666666667
+    },
+    "counts": {
+      "holdout": [
+        239,
+        300
+      ],
+      "unseen": [
+        40,
+        83
+      ],
+      "empty_dev": [
+        17,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "b8ec89a3473d8a784337430a2cff01218c782befb43094d084a53ab9b2a3d647",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 12,
+      "passed": 3
+    }
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "iso": "bor",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "60ee813192352afcbfc99069feb00c29f77ee9dc72f690520b0734cae84c3a83",
+    "dev_sha256": "12cae8497e69b07fb4184b5052b4adffeb481f201cb0f288a7c72914d71fdf9b",
+    "usage": {
+      "totalTokens": 557444,
+      "inputTokens": 539809,
+      "cachedInputTokens": 497792,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 17635,
+      "reasoningOutputTokens": 3218
+    },
+    "seconds": 406.05,
+    "tool_calls": 13,
+    "status": "complete",
+    "metrics": {
+      "holdout": 74.0,
+      "unseen": 55.26315789473684,
+      "holdout2": 76.66666666666667,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        222,
+        300
+      ],
+      "unseen": [
+        84,
+        152
+      ],
+      "holdout2": [
+        230,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "dbffc466bb35b06d9a74d51a50ab21d1664eae8dc458e46f7a5878fad48a56c7",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "iso": "bre",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "e05e7055994ebe5845b734363413db9e9bf84ffdcd89d2836f1e6f2a1a518375",
+    "dev_sha256": "02a0fe9b0348eaa2cf41f7df97cf723270fd6966c19abd240a60fa25c9b667aa",
+    "usage": {
+      "totalTokens": 2559203,
+      "inputTokens": 2521913,
+      "cachedInputTokens": 2463232,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 37290,
+      "reasoningOutputTokens": 6107
+    },
+    "seconds": 927.75,
+    "tool_calls": 30,
+    "status": "complete",
+    "metrics": {
+      "holdout": 85.33333333333333,
+      "unseen": 56.43564356435643,
+      "holdout2": 81.66666666666667,
+      "empty_dev": 57.666666666666664
+    },
+    "counts": {
+      "holdout": [
+        256,
+        300
+      ],
+      "unseen": [
+        57,
+        101
+      ],
+      "holdout2": [
+        245,
+        300
+      ],
+      "empty_dev": [
+        173,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "2bc153cd8032b9161ff5d400aa1fe3238762ce97fa977ab33a2f185b2b5b6159",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 202,
+      "passed": 151
+    }
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "iso": "kpv",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "d2e7a18d16440f123837fe05462a9a325b30880ed122faa3f7f75c10029b487c",
+    "dev_sha256": "5ecda86c7becbc99525d0d07001d42696e4792d57419c6c2d5b55714f3ff4e6e",
+    "usage": {
+      "totalTokens": 2334501,
+      "inputTokens": 2298047,
+      "cachedInputTokens": 2230016,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 36454,
+      "reasoningOutputTokens": 10095
+    },
+    "seconds": 818.44,
+    "tool_calls": 24,
+    "status": "complete",
+    "metrics": {
+      "holdout": 75.0,
+      "unseen": 67.10526315789474,
+      "holdout2": 74.66666666666667,
+      "empty_dev": 38.333333333333336
+    },
+    "counts": {
+      "holdout": [
+        225,
+        300
+      ],
+      "unseen": [
+        153,
+        228
+      ],
+      "holdout2": [
+        224,
+        300
+      ],
+      "empty_dev": [
+        115,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "b28c8d1e26fd901b79d7565913af987f2065712cfe133881117dbe8d7c508e47",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 101,
+      "passed": 83
+    }
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "iso": "mdf",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "7e08f0b18616eca92e1c584c68b2005a812cd49317047a6f3683aa360580a2ca",
+    "dev_sha256": "54555d28da146bb1c78a20b88e84730f5fd55265598d60ac0b50e3bcd57869b2",
+    "usage": {
+      "totalTokens": 1587939,
+      "inputTokens": 1553527,
+      "cachedInputTokens": 1490944,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 34412,
+      "reasoningOutputTokens": 7378
+    },
+    "seconds": 806.17,
+    "tool_calls": 26,
+    "status": "complete",
+    "metrics": {
+      "holdout": 64.66666666666667,
+      "unseen": 56.118143459915615,
+      "empty_dev": 33.666666666666664
+    },
+    "counts": {
+      "holdout": [
+        194,
+        300
+      ],
+      "unseen": [
+        133,
+        237
+      ],
+      "empty_dev": [
+        101,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "4b6de2aebb8d4e09cc59a3c3b23abe79da60dfcdc24001ac8e3a8b47ec5639f7",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 31,
+      "passed": 22
+    }
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "iso": "nhi",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "0a9db51068a04284c8c3fb736e215fe652edea15dda0eb825396a2b275e69cd0",
+    "dev_sha256": "601469782e05050fe3c0e16df633bb684ac5068a144ec71d4ec91f8d16558506",
+    "usage": {
+      "totalTokens": 652566,
+      "inputTokens": 631702,
+      "cachedInputTokens": 589824,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 20864,
+      "reasoningOutputTokens": 2122
+    },
+    "seconds": 468.55,
+    "tool_calls": 12,
+    "status": "complete",
+    "metrics": {
+      "holdout": 50.0,
+      "unseen": 18.072289156626507,
+      "holdout2": 46.0,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        150,
+        300
+      ],
+      "unseen": [
+        30,
+        166
+      ],
+      "holdout2": [
+        138,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "52c66e59cfa6e0dd2a9384ac900fc5ffe5ffd087757d584fcbd1007ad601a411",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "iso": "quc",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "2c1ca19d0f3f885a524b82a28787e59b587383d6ca79626d365b79155398e1f6",
+    "dev_sha256": "8f88170ecb77c295de2ecd1d3911c946b28de27516fd0ff334974be391d2e602",
+    "usage": {
+      "totalTokens": 967078,
+      "inputTokens": 941210,
+      "cachedInputTokens": 895872,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 25868,
+      "reasoningOutputTokens": 4299
+    },
+    "seconds": 622.17,
+    "tool_calls": 18,
+    "status": "complete",
+    "metrics": {
+      "holdout": 77.33333333333333,
+      "unseen": 57.41935483870968,
+      "holdout2": 80.66666666666667,
+      "empty_dev": 49.333333333333336
+    },
+    "counts": {
+      "holdout": [
+        232,
+        300
+      ],
+      "unseen": [
+        89,
+        155
+      ],
+      "holdout2": [
+        242,
+        300
+      ],
+      "empty_dev": [
+        148,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "60c22847c5b962af40a92fa1510a4a3177dd5bd5cc704f9a02788b9851ff10e6",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 60,
+      "passed": 38
+    }
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "iso": "say",
+    "variant": "base1",
+    "attempt": 1,
+    "ontology_sha256": "4538393ec6e3abbf79819a7fbad93839189e16e9290392c01413db42170e901c",
+    "dev_sha256": "1e05d6224244e7138b7ee3bb65c0d450b92b82d1cd1ab3082984ec11c66cf1d9",
+    "usage": {
+      "totalTokens": 995382,
+      "inputTokens": 968602,
+      "cachedInputTokens": 922752,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 26780,
+      "reasoningOutputTokens": 4608
+    },
+    "seconds": 600.95,
+    "tool_calls": 17,
+    "status": "complete",
+    "metrics": {
+      "holdout": 72.33333333333333,
+      "unseen": 8.75,
+      "holdout2": 72.0,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        217,
+        300
+      ],
+      "unseen": [
+        7,
+        80
+      ],
+      "holdout2": [
+        216,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "b8c11c7b192da59e67d13da95875017f1ca1ecf2b2c2b57c1db08546b9a589ea",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "iso": "aln",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "dff86aa6f5d428d4ae5cda24ad5ee1aed5fe89d390d7f435ee0d62682e2c932f",
+    "dev_sha256": "6a6e13fed0f7554e53862fcb522e3e663e221a06a2e1c589dbef96e7b2e1d3e4",
+    "usage": {
+      "totalTokens": 1138750,
+      "inputTokens": 1110094,
+      "cachedInputTokens": 1043584,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 28656,
+      "reasoningOutputTokens": 5009
+    },
+    "seconds": 660.03,
+    "tool_calls": 19,
+    "status": "complete",
+    "metrics": {
+      "holdout": 74.66666666666667,
+      "unseen": 28.571428571428573,
+      "holdout2": 76.66666666666667,
+      "empty_dev": 19.666666666666668
+    },
+    "counts": {
+      "holdout": [
+        224,
+        300
+      ],
+      "unseen": [
+        30,
+        105
+      ],
+      "holdout2": [
+        230,
+        300
+      ],
+      "empty_dev": [
+        59,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "a3d0464f011159ccbae3303399a32b6b1a22947bf1de9c17fd55d20c6a10cc95",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 98,
+      "passed": 21
+    }
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "iso": "bam",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "3242435961b333b6e23bd1258795e917116f9c76f55bd720091dd29dfbc3d0e5",
+    "dev_sha256": "5268c1b3696fd40d8fc7e3a48c3155c9df4ac28a80db1637ec071818a8eaa9dd",
+    "usage": {
+      "totalTokens": 1084170,
+      "inputTokens": 1058408,
+      "cachedInputTokens": 1018496,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 25762,
+      "reasoningOutputTokens": 5329
+    },
+    "seconds": 583.08,
+    "tool_calls": 18,
+    "status": "complete",
+    "metrics": {
+      "holdout": 84.66666666666667,
+      "unseen": 2.380952380952381,
+      "holdout2": 87.66666666666667,
+      "empty_dev": 34.333333333333336
+    },
+    "counts": {
+      "holdout": [
+        254,
+        300
+      ],
+      "unseen": [
+        1,
+        42
+      ],
+      "holdout2": [
+        263,
+        300
+      ],
+      "empty_dev": [
+        103,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "d4156fa2c1702e3beeb146c42d22168c4598ed8977f6d9d23d12b39edfd0e29d",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 102,
+      "passed": 72
+    }
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "iso": "bho",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "6eb0ca1fa32d96c0915f95d04afeba652ea424cf4132a86e533acac12e3ea96c",
+    "dev_sha256": "d6146d24f447ece27c214a0330761303a3ae2d280953e62ce15dd6d04482abb7",
+    "usage": {
+      "totalTokens": 1408179,
+      "inputTokens": 1377781,
+      "cachedInputTokens": 1324928,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 30398,
+      "reasoningOutputTokens": 4833
+    },
+    "seconds": 684.56,
+    "tool_calls": 23,
+    "status": "complete",
+    "metrics": {
+      "holdout": 80.0,
+      "unseen": 49.397590361445786,
+      "empty_dev": 12.333333333333334
+    },
+    "counts": {
+      "holdout": [
+        240,
+        300
+      ],
+      "unseen": [
+        41,
+        83
+      ],
+      "empty_dev": [
+        37,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "bcc1c41e3e2a6c0c4d46071789def2e0df08d268099537649739b4339fd3ac48",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 11,
+      "passed": 3
+    }
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "iso": "bor",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "33b0e34e65516d4ea02c7ebccc40a93eb19c2f389e336bb44b48d49019c56187",
+    "dev_sha256": "12cae8497e69b07fb4184b5052b4adffeb481f201cb0f288a7c72914d71fdf9b",
+    "usage": {
+      "totalTokens": 1219837,
+      "inputTokens": 1194808,
+      "cachedInputTokens": 1153408,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 25029,
+      "reasoningOutputTokens": 5851
+    },
+    "seconds": 570.16,
+    "tool_calls": 18,
+    "status": "complete",
+    "metrics": {
+      "holdout": 73.66666666666667,
+      "unseen": 54.60526315789474,
+      "holdout2": 75.33333333333333,
+      "empty_dev": 3.3333333333333335
+    },
+    "counts": {
+      "holdout": [
+        221,
+        300
+      ],
+      "unseen": [
+        83,
+        152
+      ],
+      "holdout2": [
+        226,
+        300
+      ],
+      "empty_dev": [
+        10,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "85a527431d5b886fdc79ed68ca226c43f22880194006512866d46e2d78344810",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "iso": "bre",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "6daeffdb81e3206263bcad453bd4a3f3eebfecb98cbb4b70a8c7cbbf8e22a5e8",
+    "dev_sha256": "02a0fe9b0348eaa2cf41f7df97cf723270fd6966c19abd240a60fa25c9b667aa",
+    "usage": {
+      "totalTokens": 1440039,
+      "inputTokens": 1409094,
+      "cachedInputTokens": 1352192,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 30945,
+      "reasoningOutputTokens": 5261
+    },
+    "seconds": 751.27,
+    "tool_calls": 23,
+    "status": "complete",
+    "metrics": {
+      "holdout": 84.0,
+      "unseen": 52.475247524752476,
+      "holdout2": 82.33333333333333,
+      "empty_dev": 54.666666666666664
+    },
+    "counts": {
+      "holdout": [
+        252,
+        300
+      ],
+      "unseen": [
+        53,
+        101
+      ],
+      "holdout2": [
+        247,
+        300
+      ],
+      "empty_dev": [
+        164,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "52b478de5dc9c5288f75f54f77a73e40fe94e23629c126a93f57a99483da22af",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 56,
+      "passed": 27
+    }
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "iso": "kpv",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "3c80c68215abfc672f6e3b41c1f276fc20ac2dc6eb7e528cca5e16f96f0c25dc",
+    "dev_sha256": "5ecda86c7becbc99525d0d07001d42696e4792d57419c6c2d5b55714f3ff4e6e",
+    "usage": {
+      "totalTokens": 1707909,
+      "inputTokens": 1679273,
+      "cachedInputTokens": 1620096,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 28636,
+      "reasoningOutputTokens": 6313
+    },
+    "seconds": 679.94,
+    "tool_calls": 20,
+    "status": "complete",
+    "metrics": {
+      "holdout": 69.66666666666667,
+      "unseen": 60.08771929824562,
+      "holdout2": 68.33333333333333,
+      "empty_dev": 45.0
+    },
+    "counts": {
+      "holdout": [
+        209,
+        300
+      ],
+      "unseen": [
+        137,
+        228
+      ],
+      "holdout2": [
+        205,
+        300
+      ],
+      "empty_dev": [
+        135,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "96248c0bd509bf4d3db0de57e486ec4b61f319cd06c0bf42308d3e1b3684db2d",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 572,
+      "passed": 417
+    }
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "iso": "mdf",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "0966324e390da318c4a11d3da59b562c95d9c8e29f8741053869bc9a5d4be53f",
+    "dev_sha256": "54555d28da146bb1c78a20b88e84730f5fd55265598d60ac0b50e3bcd57869b2",
+    "usage": {
+      "totalTokens": 1692731,
+      "inputTokens": 1667441,
+      "cachedInputTokens": 1594368,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 25290,
+      "reasoningOutputTokens": 5456
+    },
+    "seconds": 644.34,
+    "tool_calls": 22,
+    "status": "complete",
+    "metrics": {
+      "holdout": 63.333333333333336,
+      "unseen": 54.43037974683544,
+      "empty_dev": 29.333333333333332
+    },
+    "counts": {
+      "holdout": [
+        190,
+        300
+      ],
+      "unseen": [
+        129,
+        237
+      ],
+      "empty_dev": [
+        88,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "967dc1aa4a9ef5ed7fb9cd851593630e9ffcd8cab9bc88bb5c5b5d804486beca",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 444,
+      "passed": 315
+    }
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "iso": "nhi",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "4e706ed76e4b770d87bfc2282ac60da2209a386af5086a4400740b2dc73ddc08",
+    "dev_sha256": "601469782e05050fe3c0e16df633bb684ac5068a144ec71d4ec91f8d16558506",
+    "usage": {
+      "totalTokens": 1188065,
+      "inputTokens": 1164835,
+      "cachedInputTokens": 1097472,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 23230,
+      "reasoningOutputTokens": 4627
+    },
+    "seconds": 548.81,
+    "tool_calls": 20,
+    "status": "complete",
+    "metrics": {
+      "holdout": 50.0,
+      "unseen": 18.072289156626507,
+      "holdout2": 46.0,
+      "empty_dev": 2.0
+    },
+    "counts": {
+      "holdout": [
+        150,
+        300
+      ],
+      "unseen": [
+        30,
+        166
+      ],
+      "holdout2": [
+        138,
+        300
+      ],
+      "empty_dev": [
+        6,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "cfc1e945ae76fcbb4989ccdad62e8e0cb9e9eafda0b04553f89c7d61973df8f1",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 8,
+      "passed": 7
+    }
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "iso": "quc",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "944e7d0302f070e1fd8b39aa454c5fcce3e4be418d4a843fda93b8a384384a4e",
+    "dev_sha256": "8f88170ecb77c295de2ecd1d3911c946b28de27516fd0ff334974be391d2e602",
+    "usage": {
+      "totalTokens": 1849482,
+      "inputTokens": 1814113,
+      "cachedInputTokens": 1757056,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 35369,
+      "reasoningOutputTokens": 7885
+    },
+    "seconds": 805.05,
+    "tool_calls": 24,
+    "status": "complete",
+    "metrics": {
+      "holdout": 80.0,
+      "unseen": 62.58064516129032,
+      "holdout2": 83.33333333333333,
+      "empty_dev": 38.333333333333336
+    },
+    "counts": {
+      "holdout": [
+        240,
+        300
+      ],
+      "unseen": [
+        97,
+        155
+      ],
+      "holdout2": [
+        250,
+        300
+      ],
+      "empty_dev": [
+        115,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "c0d30b94eb5ef5ab56c1f941641d5ad68c0ce609aac78cfc3b3549d130c7ab1c",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 106,
+      "passed": 71
+    }
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "iso": "say",
+    "variant": "prof1",
+    "attempt": 1,
+    "ontology_sha256": "c6e3ede5d84b6a94d686a976742c9c8ae6e576361fa24a02bcf491f8aacee1dd",
+    "dev_sha256": "1e05d6224244e7138b7ee3bb65c0d450b92b82d1cd1ab3082984ec11c66cf1d9",
+    "usage": {
+      "totalTokens": 729403,
+      "inputTokens": 709358,
+      "cachedInputTokens": 676480,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 20045,
+      "reasoningOutputTokens": 3551
+    },
+    "seconds": 456.69,
+    "tool_calls": 14,
+    "status": "complete",
+    "metrics": {
+      "holdout": 74.33333333333333,
+      "unseen": 17.5,
+      "holdout2": 74.66666666666667,
+      "empty_dev": 0.0
+    },
+    "counts": {
+      "holdout": [
+        223,
+        300
+      ],
+      "unseen": [
+        14,
+        80
+      ],
+      "holdout2": [
+        224,
+        300
+      ],
+      "empty_dev": [
+        0,
+        300
+      ]
+    },
+    "errors": {},
+    "code_sha256": "4ca51870140f46cca7e1de2993232ec7b335e27719aff224ae5649c8ecc59b1b",
+    "rules": {
+      "lint_issues": 0,
+      "fixtures": 0,
+      "passed": 0
+    }
+  }
+]
